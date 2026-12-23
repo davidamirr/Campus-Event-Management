@@ -1,7 +1,6 @@
 # CSE336s Software Design Patterns — Fall 2026
 ## Scenario B: Campus Event Management (JavaFX Edition)
 
-- **Team ID:** [Team ID]
 - **Assigned Scenario:** Scenario B — Campus Event Management
 - **Team Members:**
   1. David Amir Mahrous (ID: 2300228)
