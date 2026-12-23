@@ -2,8 +2,6 @@
 
 ## Scenario B: Campus Event Management
 
-* **Team ID:** \[Team ID\]
-
 * **Assigned Scenario:** Scenario B — Campus Event Management
 
 * **Team Members:**
